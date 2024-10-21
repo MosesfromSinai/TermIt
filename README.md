@@ -2,7 +2,7 @@
  > Prompt text is any lines beginning with "\>"
  > Replace anything between \<...\> with your project specifics and remove angle brackets. For example, you need to name your project and replace the header right below this line with that title (no angle brackets). 
 
-# \ Pro
+# TaskIt
  
  > Authors: Aanchal Acharya (https://github.com/aanch013)
  > Natasha Williams (https://github.com/4natz)
