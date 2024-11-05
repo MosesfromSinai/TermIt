@@ -19,16 +19,16 @@
 > * All project phases are to be submitted to this GitHub repository. You should modify this README file to reflect the different phases of the project. In addition, you should regularly hold sprint meetings with your group. You will need to hold two to three scrum/check-in meetings with your lab TA/reader at different times in addition to the final demo. -->
 
 # Project Description
- > * Importance: This project is of crucial importance to users because of its practical use. The Task Scheduler will allow users to manage tasks efficiently by enabling the creation, categorization, and prioritization of tasks. This is important as it addresses a common need in time management, allowing users to organize their work, personal, and academic tasks, which can enhance productivity and help with managing deadlines.
- >
- > * Tools and Management: This project will be developed using C++ as the primary programming language. C++ was chosen for its efficiency, flexibility, and powerful support for a task scheduler project. We will follow the Scrum methodology throughout the development process as it allows the project to be broken down into smaller, manageable sprints where we will plan, develop, and review features incrementally. For task tracking and collaboration, we will use GitHub Projects, which provides a visual project board to manage and monitor progress. Our GitHub project board will feature columns such as "To Do," "In Progress," "In Testing," and "Done," which will reflect the current status of tasks within the development cycle. A Product Backlog will also be created to list all planned features and improvements, ensuring that we stay on track throughout the development phases.
- >
- > * User input and output: The application will accept user inputs such as task titles, descriptions, categories, priority levels, due dates, and durations. The system will output a well-organized task list where users can view, edit, and manage tasks. There is a possibility that a feature could be implemented that grants users the ability to sort them by various criteria like priority or due date.
- >
- > * Features include: Task Management (Create, edit, and delete tasks with various attributes such as titles, descriptions, and priority levels). Task Lists (Group tasks into lists to manage larger tasks/projects). Undo Functionality (Reverse recent changes). Task Sorting (Automatically sort tasks by priority, due date, or category).
+ * Importance: This project is of crucial importance to users because of its practical use. The Task Scheduler will allow users to manage tasks efficiently by enabling the creation, categorization, and prioritization of tasks. This is important as it addresses a common need in time management, allowing users to organize their work, personal, and academic tasks, which can enhance productivity and help with managing deadlines.
+
+ * Tools and Management: This project will be developed using C++ as the primary programming language. C++ was chosen for its efficiency, flexibility, and powerful support for a task scheduler project. We will follow the Scrum methodology throughout the development process as it allows the project to be broken down into smaller, manageable sprints where we will plan, develop, and review features incrementally. For task tracking and collaboration, we will use GitHub Projects, which provides a visual project board to manage and monitor progress. Our GitHub project board will feature columns such as "To Do," "In Progress," "In Testing," and "Done," which will reflect the current status of tasks within the development cycle. A Product Backlog will also be created to list all planned features and improvements, ensuring that we stay on track throughout the development phases.
+
+ * User input and output: The application will accept user inputs such as task titles, descriptions, categories, priority levels, due dates, and durations. The system will output a well-organized task list where users can view, edit, and manage tasks. There is a possibility that a feature could be implemented that grants users the ability to sort them by various criteria like priority or due date.
+
+ * Features include: Task Management (Create, edit, and delete tasks with various attributes such as titles, descriptions, and priority levels). Task Lists (Group tasks into lists to manage larger tasks/projects). Undo Functionality (Reverse recent changes). Task Sorting (Automatically sort tasks by priority, due date, or category).
 
  <!-- > You also need to set up an empty project board using GitHub projects (board view with default columns). Make sure you add the board under your project repository. You should also have a Product Backlog and In testing columns added. All columns should be in the right order. -->
- > ## Phase II
+ <!-- > ## Phase II
  > In addition to completing the "User Interface Specification" and "Class Diagram" sections below, you will need to:
  > * Create an "Epic" (note) for each feature. Place these epics in the `Product Backlog` column
  > * Complete your first *sprint planning* meeting to plan out the next 7 days of work.
@@ -39,7 +39,7 @@
  >   * The first check-in needs to be scheduled with your lab TA. During that meeting, you will discuss your project design/class diagram from phase II.
  >   * The second check-in should be scheduled with a reader. During that meeting you will discuss:
  >     * The tasks you are planning for the first sprint
- >     * How work will be divided between the team members
+ >     * How work will be divided between the team members -->
 
 
 
@@ -134,7 +134,19 @@ This is a general `Confirmation` screen used to prompt and ask the user if they 
 
 
 ## Class Diagram
- > Include a **class diagram(s)** for your project and a **description** of the diagram(s). Your class diagram(s) should include all the main classes you plan for the project. This should be in sufficient detail that another group could pick up the project this point and successfully complete it. Use proper UML notation (as discussed in the course slides).
+ ![image](https://github.com/user-attachments/assets/5a45cf57-6582-46aa-bbdc-430a2046f8f3)
+
+**User:** The main entity that interacts with the system. Each `User` has a `userID`, `name`. They can create and manage tasks, task lists, and schedules through various methods like `createTask`, `editTask`, and `suggestSchedule`.
+
+**Task:** Represents an individual task with attributes such as `taskID`, `title`, `description`, `classification`, `priority`, `duration`, and `dueDate`. Tasks can be edited or deleted using the respective methods.
+
+**TaskList:** Allows grouping of multiple tasks, helping users organize related tasks under a list. Each `TaskList` has a unique `listID`, a `name`, and a collection of `Task` objects. Users can add or remove tasks within a list and edit the list name.
+
+**CategoryList:** Allows users to view, add, and remove categories. Holds and manages multiple Category objects. Each category list has a `categoryListId`. Functions like adding and deleting categories, displaying all categories, and a back navigation are included.
+
+**Category:** This class is used to classify tasks into their respective categories. This allows users to better organize and filter their tasks. This class uses `categoryId`, and `name` to classify the specific category, with the ability to edit and delete the category.
+
+
  
  > ## Phase III
  > You will need to schedule a check-in for the second scrum meeting with the same reader you had your first scrum meeting with (using Calendly). Your entire team must be present. This meeting will occur on week 8 during lab time.
