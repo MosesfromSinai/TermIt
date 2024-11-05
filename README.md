@@ -40,14 +40,98 @@
  >   * The second check-in should be scheduled with a reader. During that meeting you will discuss:
  >     * The tasks you are planning for the first sprint
  >     * How work will be divided between the team members
-## User Interface Specification
- > Include a navigation diagram for your screens and the layout of each of those screens as desribed below. For all the layouts/diagrams, you can use any tool such as PowerPoint or a drawing program. (Specification requirement is adapted from the User Interface Design Document Template of CMSC 345 at the University of Maryland Global Campus)
+
+
+
+
+## User Interface Specification  
 
 ### Navigation Diagram
-> Draw a diagram illustrating how the user can navigate from one screen to another. Here is an [example](https://creately.com/diagram/example/ikfqudv82/user-navigation-diagram-classic?r=v). It can be useful to label each symbol that represents a screen so that you can reference the screens in the next section or the rest of the document if necessary. Give a brief description of what the diagram represents.
+![image](https://github.com/cs100/final-project-aacha013-nwill047-curen08-mavil072/blob/cd42bd772dee855163a229679be339a5e20dca4a/media/Nav_diagram.png)
 
-### Screen Layouts
-> Include the layout of each of your screens. The layout should describe the screen’s major components such as menus and prompts for user inputs and expected output, or any graphical user interface components if applicable (e.g. buttons, text boxes, etc). Explain what is on the layout, and the purpose of each menu item, button, etc. If many screens share the same layout, start by describing the general layout and then list the screens that will be using that layout and the differences between each of them.
+This diagram represents the main loop for the task scheduling program, involving basic commands like creating, editing, and deleting tasks as well as creating, renaming, and deleting categories which tasks are grouped by. `Tasks List` is the “homescreen” for the software with other functions either embedded in the `Tasks List` screen itself, or being handled in separate dedicated screens like the `Create Task` or `Category List`.
+Navigation is handled via a mouse and is centered around a main “toolbar” that handles buttons one can interact with as well as any messages to the user.  
+
+### Screen Layouts  
+#### Screen: Tasks List
+![image](https://github.com/cs100/final-project-aacha013-nwill047-curen08-mavil072/blob/cd42bd772dee855163a229679be339a5e20dca4a/media/Layout_Tasks%20List.png)
+This is the main “home screen” `Tasks List`. Most of the screens in this program will use this screen as a base with the _Main Toolbar_ and _Title Bar_ being shared among the majority of them with only minor changes.
+##### **Tasks List’s Main Components:**
+- Title Bar / Current Date + Time
+  > As the name implies this element displays the date and time along with a title that is persistent across most screens
+- Main Toolbar
+  > This element is the basis for navigation as it houses buttons or other controls used to navigate between menus. In this case it holds both “_Categories_” and “_New Task_” which transition to both the `Categories List` and `Create Task` screens respectively.
+- Category Tabs
+  > This element houses individual category tabs used to quickly navigate and select categories. Can be made variable to house more or less categories however there will never be less than 1 category (the All) category.
+- Task List
+  > This element displays a simple list of all the tasks in the selected categories’ tab, it’s main function is to provide an easy way to navigate through tasks and view them without having to select each one individually.
+- Selected Task Content
+  > The contents of the selected task in _Task List_ showing information such as the task description, category, date, and any extra items that may be tied to a task
+- Information / Message Ribbon
+  > Used to relay information to the user, whether it be the currently selected item, total number of tasks / categories, or other information as needed.
+- Exit
+  > Halts the program and stops execution
+---
+#### Screen: Task Select  
+![image](https://github.com/cs100/final-project-aacha013-nwill047-curen08-mavil072/blob/cd42bd772dee855163a229679be339a5e20dca4a/media/Layout_Task%20Select.png)
+This screen is nearly identical to the `Tasks List` screen with the only difference being the buttons in the _Main Toolbar_. Screen changes when a task is selected (this also populates _Selected Task_ Content with the respective information from said task.
+##### **Task Select’s Main Components:**
+- Main Toolbar
+  > This element now houses 3 buttons: “_Back_”, “_Edit Task_”, and “_Delete Task_”
+  > - **Back** sends the user back to the `Tasks List` screen and depopulates _Selected Task Content_
+  > - **Edit Task** transports the user to the `Edit Task` screen to edit the currently selected task
+  > - **Delete Task** transports the user to the `Confirmation` screen to verify if they want to delete the currently selected task
+- All other items are the same
+---
+#### Screen: Edit Task  
+![image](https://github.com/cs100/final-project-aacha013-nwill047-curen08-mavil072/blob/cd42bd772dee855163a229679be339a5e20dca4a/media/Layout_Edit%20Task.png)
+This is the `Edit Task` screen, used to edit the currently selected task. The user can input text into fields present in _Selected Task Content_ by interacting and typing into them. This screen is largely the same otherwise with different buttons populating the _Main Toolbar_ once again.
+##### **Edit Task’s Main Components:**
+- Main Toolbar
+  > This element now houses 3 buttons: “_Save_”, “_Cancel_”, and “_Delete Task_”
+  > - **Save** sends the user back to the `Tasks List` screen, depopulates _Selected Task Content_ and saves changes to the selected task with the filled in information.
+  > - **Cancel** transports the user to the `Tasks List` screen. Changes made are discarded.
+  > - **Delete Task** transports the user to the `Confirmation` screen to verify if they want to delete the currently selected task
+---
+#### Screen: Create Task
+![image](https://github.com/cs100/final-project-aacha013-nwill047-curen08-mavil072/blob/cd42bd772dee855163a229679be339a5e20dca4a/media/Layout_Create%20Task.png)
+This is the `Create Task` screen which is used to create a new task by filling out fields present within _New Task Info_ and _New Task Content_. This screen retains _Main Toolbar_ but loses _Category Tabs_ as they are not needed. The buttons present in _Main Toolbar_ change once again.
+##### **Create Task’s Main Components:**
+- Main Toolbar
+  > This element now houses 2 buttons: “_Save_”, and “_Cancel_”
+  > - **Save** sends the user back to the `Tasks Lists` screen and saves changes to a newly created task with the filled in information from both _New Task Info_ and _New Task Content_.
+  > - **Cancel** transports the user to the `Tasks List` screen. Changes made are discarded.
+- New Task Info
+  > This element is reliant on user input and houses fields for the new task’s name, category, date, priority, any other information besides what is in _New Task Content_.
+- New Task Content
+  > Similar to _New Task Info_, this field houses items like a description, and any notes the user wants to add in the fields provided.
+---
+#### Screen: Category List
+![image](https://github.com/cs100/final-project-aacha013-nwill047-curen08-mavil072/blob/cd42bd772dee855163a229679be339a5e20dca4a/media/Layout_Categories.png)
+This is the `Category List` screen which is used to view, add, or delete all present categories. It shares roots with the `Create Task` screen but handles categories instead. The user can select a category and view all tasks that are under that category, rename a category by clicking and typing into the namefield, and delete a category by selecting and pressing the “_Delete Category_” button.
+##### **Category List’s Main Components:**
+- Main Toolbar
+  > This element now houses 3 buttons: “_Back_”, “_Add_” and “_Delete_” category
+  > - **Back** sends the user back to the `Tasks Lists` screen
+  > - **Add Category** creates a new category with input from the user. The screen does not change but the list is updated.
+  > - **Delete Category** transports the user to the `Confirmation` screen to verify if they want to delete the currently selected category.
+- Category List
+  > This element houses a simple list of all existing categories in order of creation.
+  > - Users can rename a category by selecting it and typing over the name it currently has.
+  > - `Category List` also populates the region to its right which is another list, this time showing all tasks which are under that category.
+---
+#### Screen: Confirmation
+![image](https://github.com/cs100/final-project-aacha013-nwill047-curen08-mavil072/blob/cd42bd772dee855163a229679be339a5e20dca4a/media/Layout_Confirmation.png)
+This is a general `Confirmation` screen used to prompt and ask the user if they are certain they want to perform an action such as deleting a task or category. The user **MUST** select one of the two options to proceed and will be given a short message pertaining to the action to be verified.  
+```Are you sure you want to delete the task: [TASK TITLE] ?```
+##### **Confirmation’s Main Components:**
+- Action Confirmation Prompt
+  > This element houses 2 buttons: “_Yes_”, and “_No_” which depending on the context will do their respective actions  
+  > Appears either on top of everything else or alone on a blank screen to draw attention and forces the user to select an option (no other elements can be interacted with)
+- This screen is shared between both `Delete Task` and `Delete Category` although the message is changed to reflect the action taking place.
+
+
+
 
 ## Class Diagram
  > Include a **class diagram(s)** for your project and a **description** of the diagram(s). Your class diagram(s) should include all the main classes you plan for the project. This should be in sufficient detail that another group could pick up the project this point and successfully complete it. Use proper UML notation (as discussed in the course slides).
