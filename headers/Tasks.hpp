@@ -16,7 +16,7 @@ class Tasks {
         string getDueDate() const;
         void setDueDate(string& dueDate);
         int getPriority() const;
-        void setPriority(int);
+        void setPriority(int& priority);
         void markAsCompleted();
         void markAsIncomplete();
         bool isCompleted();
