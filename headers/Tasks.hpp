@@ -13,6 +13,8 @@ class Tasks {
         time_t dueDate;
         int priority;
         bool completed;
+        Tasks(time_t dueDate = 0, int priority = 0, bool completed = false);
+
     public:
         string getDueDate() const;
         void setDueDate(string& dueDate);
