@@ -1,0 +1,25 @@
+#ifndef TASKS_H
+#define TASKS_H
+
+#include <string>
+#include <chrono>
+#include <ctime>
+
+using namespace std;
+
+class Tasks {
+    protected:
+        time_t dueDate;
+        int priority;
+        bool completed;
+    public:
+        string getDueDate() const;
+        void setDueDate(string& dueDate);
+        int getPriority() const;
+        void setPriority(int);
+        void markAsCompleted();
+        void markAsIncomplete();
+        bool isCompleted();
+}
+
+#endif
