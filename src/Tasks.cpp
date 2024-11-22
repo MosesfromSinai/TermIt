@@ -25,3 +25,15 @@ void setDueDate(const string& dueDateStr) {
     
     dueDate = mktime(&timeInfo); //sets dueDate to time_t value in string form
 }
+
+void Tasks::markAsCompleted() {
+    this->completed = true;
+}
+
+void Tasks::markAsIncomplete() {
+    this->completed = false;
+}
+
+bool Tasks::isCompleted() const {
+    return this->completed;
+}
