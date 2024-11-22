@@ -6,7 +6,7 @@ using namespace std;
 void User::addCategory(const string& categoryName) { // Add a category
     for (int i = 0; i < categories.size(); i++) {
         if (categories[i] == categoryName) {
-            cout << "Category '" << categoryName << "' already exists.\n";
+            cout << "Category '" << categoryName << "' already exists" << endl;
             return;
         }
     }
