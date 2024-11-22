@@ -1,12 +1,12 @@
 #include "Tasks.hpp"
 
-    Tasks(time_t dueDate, int priority, bool completed) {
-        dueDate = 0;
-        priority = 0;
-        completed = false;
-    }
+Tasks::Tasks(time_t dueDate, int priority, bool completed) {
+    dueDate = 0;
+    priority = 0;
+    completed = false;
+}
 
-string getDueDate() const {
+string Tasks::getDueDate() const {
     char buffer[80]; //stores human-readable version of time_t value
     struct tm *timeInfo;
     
@@ -17,7 +17,7 @@ string getDueDate() const {
     return string(buffer); //due date from buffer is returned as string
  }
 
-void setDueDate(const string& dueDateStr) {
+void Tasks::setDueDate(const string& dueDateStr) {
     struct tm timeInfo = {0}; //stores human-readable version of time_t value
     stringstream ss(dueDateStr); 
     
