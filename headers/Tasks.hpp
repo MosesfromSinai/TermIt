@@ -19,7 +19,7 @@ class Tasks {
         void setPriority(int& priority);
         void markAsCompleted();
         void markAsIncomplete();
-        bool isCompleted();
+        bool isCompleted() const;
 }
 
 #endif
