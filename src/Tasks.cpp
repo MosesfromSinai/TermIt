@@ -1,5 +1,11 @@
 #include "Tasks.hpp"
 
+    Tasks(time_t dueDate, int priority, bool completed) {
+        dueDate = 0;
+        priority = 0;
+        completed = false;
+    }
+
 string getDueDate() const {
     char buffer[80]; //stores human-readable version of time_t value
     struct tm *timeInfo;
