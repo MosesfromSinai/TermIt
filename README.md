@@ -144,9 +144,10 @@ This is a general `Confirmation` screen used to prompt and ask the user if they 
 
 **Tasks:** This class contains members such as the due date, priority of the task, and whether the task was completed or not. The Task class also inherits members from BaseInfo class. The Tasks class allows you to get/set a due date, get/set priority, and mark whether or not the task is completed.
 
+**SOLID Principles Applied:** The SOLID principle that we applied since the first UML diagram is the Liskov substituion principle, where objects in a program should be replaceable with instances of their subtypes without altering the correctness of that program. We applied it by allowing subclasses (Category and Task) to inherit from BaseInfo and override or use its functionality without altering the correctness of the program. For example, both Category and Task can substitute BaseInfo without breaking any of the main programs functionality. This change allowed us to write better code becuase it lets us have a more maintainable format and ensure uniformity amongst the subclasses and BaseInfo.
 
- 
- > ## Phase III
+
+  <!-- > > ## Phase III
  > You will need to schedule a check-in for the second scrum meeting with the same reader you had your first scrum meeting with (using Calendly). Your entire team must be present. This meeting will occur on week 8 during lab time.
  
  > BEFORE the meeting you should do the following:
@@ -165,7 +166,7 @@ This is a general `Confirmation` screen used to prompt and ask the user if they 
  > * How effective your last sprint was (each member should talk about what they did)
  > * Any tasks that did not get completed last sprint, and how you took them into consideration for this sprint
  > * Any bugs you've identified and created issues for during the sprint. Do you plan on fixing them in the next sprint or are they lower priority?
- > * What tasks you are planning for this next sprint.
+ > * What tasks you are planning for this next sprint. -->
 
  
  > ## Final deliverable
