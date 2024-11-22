@@ -6,6 +6,12 @@ Tasks::Tasks(time_t dueDate, int priority, bool completed) {
     completed = false;
 }
 
+Tasks::Tasks() {
+     dueDate = 0;
+    priority = 0;
+    completed = false;
+}
+
 string Tasks::getDueDate() const {
     char buffer[80]; //stores human-readable version of time_t value
     struct tm *timeInfo;
