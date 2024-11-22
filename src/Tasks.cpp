@@ -1,0 +1,21 @@
+#include "Tasks.hpp"
+
+string getDueDate() const {
+    char buffer[80]; //stores human-readable version of time_t value
+    struct tm *timeInfo;
+    
+    timeInfo = localtime(&dueDate); //converts time_t to human-readable version
+    
+    strftime(buffer, sizeof(buffer), "%Y-%m-%d", timeInfo); //sets format for due date
+    
+    return string(buffer); //due date from buffer is returned as string
+ }
+
+void setDueDate(const string& dueDateStr) {
+    struct tm timeInfo = {0}; //stores human-readable version of time_t value
+    stringstream ss(dueDateStr); 
+    
+    ss >> get_time(&timeInfo, "%Y-%m-%d"); //parses dueDateStr and fills timeInfo structure
+    
+    dueDate = mktime(&timeInfo); //sets dueDate to time_t value in string form
+}
