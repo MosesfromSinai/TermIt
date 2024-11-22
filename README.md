@@ -134,17 +134,15 @@ This is a general `Confirmation` screen used to prompt and ask the user if they 
 
 
 ## Class Diagram
- ![image](https://github.com/user-attachments/assets/5a45cf57-6582-46aa-bbdc-430a2046f8f3)
+ ![Screenshot 2024-11-21 161704](https://github.com/user-attachments/assets/781952a6-1a0f-4ed1-961a-7b1b823b9483)
+ 
+**User:** The main entity that interacts with the system. The user has the ability to create a Category list. Features the user are able to conduct include adding, deleting, viewing, and selecting categories within the category list.
 
-**User:** The main entity that interacts with the system. Each `User` has a `userID`, `name`. They can create and manage tasks, task lists, and schedules through various methods like `createTask`, `editTask`, and `suggestSchedule`.
+**BaseInfo:** This class holds members that will be inherited by other classes. Within this class, you are able to set/get names and descriptions, which is a common feature needed for both categories and tasks.
 
-**Task:** Represents an individual task with attributes such as `taskID`, `title`, `description`, `classification`, `priority`, `duration`, and `dueDate`. Tasks can be edited or deleted using the respective methods.
+**Category:** This class is used to classify tasks into their respective categories. This class inherits members from the BaseInfo class, such as `name` and `description`. Within the category class, you are able to edit the list of tasks for each category object. Adding, deleting, clearing, and viewing are all features implemented.
 
-**TaskList:** Allows grouping of multiple tasks, helping users organize related tasks under a list. Each `TaskList` has a unique `listID`, a `name`, and a collection of `Task` objects. Users can add or remove tasks within a list and edit the list name.
-
-**CategoryList:** Allows users to view, add, and remove categories. Holds and manages multiple Category objects. Each category list has a `categoryListId`. Functions like adding and deleting categories, displaying all categories, and a back navigation are included.
-
-**Category:** This class is used to classify tasks into their respective categories. This allows users to better organize and filter their tasks. This class uses `categoryId`, and `name` to classify the specific category, with the ability to edit and delete the category.
+**Tasks:** This class contains members such as the due date, priority of the task, and whether the task was completed or not. The Task class also inherits members from BaseInfo class. The Tasks class allows you to get/set a due date, get/set priority, and mark whether or not the task is completed.
 
 
  
