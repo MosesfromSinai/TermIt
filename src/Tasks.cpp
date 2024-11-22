@@ -26,6 +26,14 @@ void Tasks::setDueDate(const string& dueDateStr) {
     dueDate = mktime(&timeInfo); //sets dueDate to time_t value in string form
 }
 
+int getPriority() const {
+    return priority;
+}
+
+void setPriority(int p) {
+    priority = p;
+}
+
 void Tasks::markAsCompleted() {
     this->completed = true;
 }
