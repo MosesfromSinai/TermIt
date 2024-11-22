@@ -1,6 +1,7 @@
 #ifndef TASKS_H
 #define TASKS_H
 
+#include <iostream>
 #include <string>
 #include <chrono>
 #include <ctime>
@@ -20,6 +21,6 @@ class Tasks {
         void markAsCompleted();
         void markAsIncomplete();
         bool isCompleted() const;
-}
+};
 
 #endif
