@@ -1,0 +1,22 @@
+# Distributed under the OSI-approved BSD 3-Clause License.  See accompanying
+# file Copyright.txt or https://cmake.org/licensing for details.
+
+cmake_minimum_required(VERSION 3.5)
+
+file(MAKE_DIRECTORY
+  "/home/csmajs/aacha013/final-project-aacha013-nwill047-curen08-mavil072/build/_deps/ftxui-src"
+  "/home/csmajs/aacha013/final-project-aacha013-nwill047-curen08-mavil072/build/_deps/ftxui-build"
+  "/data/home/csmajs/aacha013/final-project-aacha013-nwill047-curen08-mavil072/build/_deps/ftxui-subbuild/ftxui-populate-prefix"
+  "/data/home/csmajs/aacha013/final-project-aacha013-nwill047-curen08-mavil072/build/_deps/ftxui-subbuild/ftxui-populate-prefix/tmp"
+  "/data/home/csmajs/aacha013/final-project-aacha013-nwill047-curen08-mavil072/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp"
+  "/data/home/csmajs/aacha013/final-project-aacha013-nwill047-curen08-mavil072/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src"
+  "/data/home/csmajs/aacha013/final-project-aacha013-nwill047-curen08-mavil072/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp"
+)
+
+set(configSubDirs )
+foreach(subDir IN LISTS configSubDirs)
+    file(MAKE_DIRECTORY "/data/home/csmajs/aacha013/final-project-aacha013-nwill047-curen08-mavil072/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/${subDir}")
+endforeach()
+if(cfgdir)
+  file(MAKE_DIRECTORY "/data/home/csmajs/aacha013/final-project-aacha013-nwill047-curen08-mavil072/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp${cfgdir}") # cfgdir has leading slash
+endif()

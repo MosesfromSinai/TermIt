@@ -13,8 +13,7 @@ class Tasks {
         time_t dueDate;
         int priority;
         bool completed;
-        Tasks(time_t dueDate = 0, int priority = 0, bool completed = false);
-
+        
     public:
         Tasks(time_t userDueDate, int userPriority, bool userCompleted);
         Tasks();

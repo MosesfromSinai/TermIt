@@ -7,7 +7,7 @@ Tasks::Tasks(time_t dueDate, int priority, bool completed) {
 }
 
 Tasks::Tasks() {
-     dueDate = 0;
+    dueDate = 0;
     priority = 0;
     completed = false;
 }
