@@ -1,4 +1,6 @@
 #include "Tasks.hpp"
+#include <iomanip>
+#include <sstream>
 
 Tasks::Tasks(time_t dueDate, int priority, bool completed) {
     dueDate = 0;
