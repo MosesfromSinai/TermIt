@@ -168,12 +168,12 @@ CMakeFiles/category_tests.dir/all: googletest/googletest/CMakeFiles/gtest.dir/al
 CMakeFiles/category_tests.dir/all: googletest/googletest/CMakeFiles/gtest_main.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/category_tests.dir/build.make CMakeFiles/category_tests.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/category_tests.dir/build.make CMakeFiles/category_tests.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=4,5,6 "Built target category_tests"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=4,5,6,7,8 "Built target category_tests"
 .PHONY : CMakeFiles/category_tests.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/category_tests.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles 7
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles 9
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/category_tests.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles 0
 .PHONY : CMakeFiles/category_tests.dir/rule
@@ -195,12 +195,12 @@ CMakeFiles/tasks_tests.dir/all: googletest/googletest/CMakeFiles/gtest.dir/all
 CMakeFiles/tasks_tests.dir/all: googletest/googletest/CMakeFiles/gtest_main.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tasks_tests.dir/build.make CMakeFiles/tasks_tests.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tasks_tests.dir/build.make CMakeFiles/tasks_tests.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=15,16,17 "Built target tasks_tests"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=17,18,19,20 "Built target tasks_tests"
 .PHONY : CMakeFiles/tasks_tests.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/tasks_tests.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles 7
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles 8
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/tasks_tests.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles 0
 .PHONY : CMakeFiles/tasks_tests.dir/rule
@@ -222,12 +222,12 @@ CMakeFiles/user_tests.dir/all: googletest/googletest/CMakeFiles/gtest.dir/all
 CMakeFiles/user_tests.dir/all: googletest/googletest/CMakeFiles/gtest_main.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/user_tests.dir/build.make CMakeFiles/user_tests.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/user_tests.dir/build.make CMakeFiles/user_tests.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=18,19,20 "Built target user_tests"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=21,22,23,24,25,26 "Built target user_tests"
 .PHONY : CMakeFiles/user_tests.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/user_tests.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles 7
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles 10
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/user_tests.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles 0
 .PHONY : CMakeFiles/user_tests.dir/rule
@@ -248,7 +248,7 @@ CMakeFiles/user_tests.dir/clean:
 googletest/googlemock/CMakeFiles/gmock.dir/all: googletest/googletest/CMakeFiles/gtest.dir/all
 	$(MAKE) $(MAKESILENT) -f googletest/googlemock/CMakeFiles/gmock.dir/build.make googletest/googlemock/CMakeFiles/gmock.dir/depend
 	$(MAKE) $(MAKESILENT) -f googletest/googlemock/CMakeFiles/gmock.dir/build.make googletest/googlemock/CMakeFiles/gmock.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=7,8 "Built target gmock"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=9,10 "Built target gmock"
 .PHONY : googletest/googlemock/CMakeFiles/gmock.dir/all
 
 # Build rule for subdir invocation for target.
@@ -275,7 +275,7 @@ googletest/googlemock/CMakeFiles/gmock_main.dir/all: googletest/googlemock/CMake
 googletest/googlemock/CMakeFiles/gmock_main.dir/all: googletest/googletest/CMakeFiles/gtest.dir/all
 	$(MAKE) $(MAKESILENT) -f googletest/googlemock/CMakeFiles/gmock_main.dir/build.make googletest/googlemock/CMakeFiles/gmock_main.dir/depend
 	$(MAKE) $(MAKESILENT) -f googletest/googlemock/CMakeFiles/gmock_main.dir/build.make googletest/googlemock/CMakeFiles/gmock_main.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=9,10 "Built target gmock_main"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=11,12 "Built target gmock_main"
 .PHONY : googletest/googlemock/CMakeFiles/gmock_main.dir/all
 
 # Build rule for subdir invocation for target.
@@ -301,7 +301,7 @@ googletest/googlemock/CMakeFiles/gmock_main.dir/clean:
 googletest/googletest/CMakeFiles/gtest.dir/all:
 	$(MAKE) $(MAKESILENT) -f googletest/googletest/CMakeFiles/gtest.dir/build.make googletest/googletest/CMakeFiles/gtest.dir/depend
 	$(MAKE) $(MAKESILENT) -f googletest/googletest/CMakeFiles/gtest.dir/build.make googletest/googletest/CMakeFiles/gtest.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=11,12 "Built target gtest"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=13,14 "Built target gtest"
 .PHONY : googletest/googletest/CMakeFiles/gtest.dir/all
 
 # Build rule for subdir invocation for target.
@@ -327,7 +327,7 @@ googletest/googletest/CMakeFiles/gtest.dir/clean:
 googletest/googletest/CMakeFiles/gtest_main.dir/all: googletest/googletest/CMakeFiles/gtest.dir/all
 	$(MAKE) $(MAKESILENT) -f googletest/googletest/CMakeFiles/gtest_main.dir/build.make googletest/googletest/CMakeFiles/gtest_main.dir/depend
 	$(MAKE) $(MAKESILENT) -f googletest/googletest/CMakeFiles/gtest_main.dir/build.make googletest/googletest/CMakeFiles/gtest_main.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=13,14 "Built target gtest_main"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=15,16 "Built target gtest_main"
 .PHONY : googletest/googletest/CMakeFiles/gtest_main.dir/all
 
 # Build rule for subdir invocation for target.

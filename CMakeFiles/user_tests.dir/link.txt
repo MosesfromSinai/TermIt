@@ -1,1 +1,1 @@
-/usr/bin/c++ CMakeFiles/user_tests.dir/tests/user_tests.cpp.o CMakeFiles/user_tests.dir/src/User.cpp.o -o user_tests  lib/libgtest.a lib/libgtest_main.a -lpthread lib/libgtest.a -lpthread 
+/usr/bin/c++ CMakeFiles/user_tests.dir/tests/user_tests.cpp.o CMakeFiles/user_tests.dir/src/User.cpp.o CMakeFiles/user_tests.dir/src/category.cpp.o CMakeFiles/user_tests.dir/src/baseinfo.cpp.o CMakeFiles/user_tests.dir/src/Tasks.cpp.o -o user_tests  lib/libgtest.a lib/libgtest_main.a -lpthread lib/libgtest.a -lpthread 

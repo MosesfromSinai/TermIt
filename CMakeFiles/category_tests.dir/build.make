@@ -97,22 +97,54 @@ CMakeFiles/category_tests.dir/src/category.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/category_tests.dir/src/category.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/src/category.cpp -o CMakeFiles/category_tests.dir/src/category.cpp.s
 
+CMakeFiles/category_tests.dir/src/baseinfo.cpp.o: CMakeFiles/category_tests.dir/flags.make
+CMakeFiles/category_tests.dir/src/baseinfo.cpp.o: src/baseinfo.cpp
+CMakeFiles/category_tests.dir/src/baseinfo.cpp.o: CMakeFiles/category_tests.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/category_tests.dir/src/baseinfo.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/category_tests.dir/src/baseinfo.cpp.o -MF CMakeFiles/category_tests.dir/src/baseinfo.cpp.o.d -o CMakeFiles/category_tests.dir/src/baseinfo.cpp.o -c /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/src/baseinfo.cpp
+
+CMakeFiles/category_tests.dir/src/baseinfo.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/category_tests.dir/src/baseinfo.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/src/baseinfo.cpp > CMakeFiles/category_tests.dir/src/baseinfo.cpp.i
+
+CMakeFiles/category_tests.dir/src/baseinfo.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/category_tests.dir/src/baseinfo.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/src/baseinfo.cpp -o CMakeFiles/category_tests.dir/src/baseinfo.cpp.s
+
+CMakeFiles/category_tests.dir/src/Tasks.cpp.o: CMakeFiles/category_tests.dir/flags.make
+CMakeFiles/category_tests.dir/src/Tasks.cpp.o: src/Tasks.cpp
+CMakeFiles/category_tests.dir/src/Tasks.cpp.o: CMakeFiles/category_tests.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/category_tests.dir/src/Tasks.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/category_tests.dir/src/Tasks.cpp.o -MF CMakeFiles/category_tests.dir/src/Tasks.cpp.o.d -o CMakeFiles/category_tests.dir/src/Tasks.cpp.o -c /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/src/Tasks.cpp
+
+CMakeFiles/category_tests.dir/src/Tasks.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/category_tests.dir/src/Tasks.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/src/Tasks.cpp > CMakeFiles/category_tests.dir/src/Tasks.cpp.i
+
+CMakeFiles/category_tests.dir/src/Tasks.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/category_tests.dir/src/Tasks.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/src/Tasks.cpp -o CMakeFiles/category_tests.dir/src/Tasks.cpp.s
+
 # Object files for target category_tests
 category_tests_OBJECTS = \
 "CMakeFiles/category_tests.dir/tests/category_tests.cpp.o" \
-"CMakeFiles/category_tests.dir/src/category.cpp.o"
+"CMakeFiles/category_tests.dir/src/category.cpp.o" \
+"CMakeFiles/category_tests.dir/src/baseinfo.cpp.o" \
+"CMakeFiles/category_tests.dir/src/Tasks.cpp.o"
 
 # External object files for target category_tests
 category_tests_EXTERNAL_OBJECTS =
 
 category_tests: CMakeFiles/category_tests.dir/tests/category_tests.cpp.o
 category_tests: CMakeFiles/category_tests.dir/src/category.cpp.o
+category_tests: CMakeFiles/category_tests.dir/src/baseinfo.cpp.o
+category_tests: CMakeFiles/category_tests.dir/src/Tasks.cpp.o
 category_tests: CMakeFiles/category_tests.dir/build.make
 category_tests: lib/libgtest.a
 category_tests: lib/libgtest_main.a
 category_tests: lib/libgtest.a
 category_tests: CMakeFiles/category_tests.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable category_tests"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable category_tests"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/category_tests.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

@@ -9,6 +9,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/src/Tasks.cpp" "CMakeFiles/tasks_tests.dir/src/Tasks.cpp.o" "gcc" "CMakeFiles/tasks_tests.dir/src/Tasks.cpp.o.d"
+  "/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/src/baseinfo.cpp" "CMakeFiles/tasks_tests.dir/src/baseinfo.cpp.o" "gcc" "CMakeFiles/tasks_tests.dir/src/baseinfo.cpp.o.d"
   "/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/tests/tasks_tests.cpp" "CMakeFiles/tasks_tests.dir/tests/tasks_tests.cpp.o" "gcc" "CMakeFiles/tasks_tests.dir/tests/tasks_tests.cpp.o.d"
   )
 

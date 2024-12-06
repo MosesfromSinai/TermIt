@@ -280,7 +280,9 @@ src/Tasks.o: src/Tasks.cpp.o
 
 # target to build an object file
 src/Tasks.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/category_tests.dir/build.make CMakeFiles/category_tests.dir/src/Tasks.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tasks_tests.dir/build.make CMakeFiles/tasks_tests.dir/src/Tasks.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/user_tests.dir/build.make CMakeFiles/user_tests.dir/src/Tasks.cpp.o
 .PHONY : src/Tasks.cpp.o
 
 src/Tasks.i: src/Tasks.cpp.i
@@ -288,7 +290,9 @@ src/Tasks.i: src/Tasks.cpp.i
 
 # target to preprocess a source file
 src/Tasks.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/category_tests.dir/build.make CMakeFiles/category_tests.dir/src/Tasks.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tasks_tests.dir/build.make CMakeFiles/tasks_tests.dir/src/Tasks.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/user_tests.dir/build.make CMakeFiles/user_tests.dir/src/Tasks.cpp.i
 .PHONY : src/Tasks.cpp.i
 
 src/Tasks.s: src/Tasks.cpp.s
@@ -296,7 +300,9 @@ src/Tasks.s: src/Tasks.cpp.s
 
 # target to generate assembly for a file
 src/Tasks.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/category_tests.dir/build.make CMakeFiles/category_tests.dir/src/Tasks.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tasks_tests.dir/build.make CMakeFiles/tasks_tests.dir/src/Tasks.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/user_tests.dir/build.make CMakeFiles/user_tests.dir/src/Tasks.cpp.s
 .PHONY : src/Tasks.cpp.s
 
 src/User.o: src/User.cpp.o
@@ -329,6 +335,9 @@ src/baseinfo.o: src/baseinfo.cpp.o
 # target to build an object file
 src/baseinfo.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/baseinfo_tests.dir/build.make CMakeFiles/baseinfo_tests.dir/src/baseinfo.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/category_tests.dir/build.make CMakeFiles/category_tests.dir/src/baseinfo.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tasks_tests.dir/build.make CMakeFiles/tasks_tests.dir/src/baseinfo.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/user_tests.dir/build.make CMakeFiles/user_tests.dir/src/baseinfo.cpp.o
 .PHONY : src/baseinfo.cpp.o
 
 src/baseinfo.i: src/baseinfo.cpp.i
@@ -337,6 +346,9 @@ src/baseinfo.i: src/baseinfo.cpp.i
 # target to preprocess a source file
 src/baseinfo.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/baseinfo_tests.dir/build.make CMakeFiles/baseinfo_tests.dir/src/baseinfo.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/category_tests.dir/build.make CMakeFiles/category_tests.dir/src/baseinfo.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tasks_tests.dir/build.make CMakeFiles/tasks_tests.dir/src/baseinfo.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/user_tests.dir/build.make CMakeFiles/user_tests.dir/src/baseinfo.cpp.i
 .PHONY : src/baseinfo.cpp.i
 
 src/baseinfo.s: src/baseinfo.cpp.s
@@ -345,6 +357,9 @@ src/baseinfo.s: src/baseinfo.cpp.s
 # target to generate assembly for a file
 src/baseinfo.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/baseinfo_tests.dir/build.make CMakeFiles/baseinfo_tests.dir/src/baseinfo.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/category_tests.dir/build.make CMakeFiles/category_tests.dir/src/baseinfo.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tasks_tests.dir/build.make CMakeFiles/tasks_tests.dir/src/baseinfo.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/user_tests.dir/build.make CMakeFiles/user_tests.dir/src/baseinfo.cpp.s
 .PHONY : src/baseinfo.cpp.s
 
 src/category.o: src/category.cpp.o
@@ -353,6 +368,7 @@ src/category.o: src/category.cpp.o
 # target to build an object file
 src/category.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/category_tests.dir/build.make CMakeFiles/category_tests.dir/src/category.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/user_tests.dir/build.make CMakeFiles/user_tests.dir/src/category.cpp.o
 .PHONY : src/category.cpp.o
 
 src/category.i: src/category.cpp.i
@@ -361,6 +377,7 @@ src/category.i: src/category.cpp.i
 # target to preprocess a source file
 src/category.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/category_tests.dir/build.make CMakeFiles/category_tests.dir/src/category.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/user_tests.dir/build.make CMakeFiles/user_tests.dir/src/category.cpp.i
 .PHONY : src/category.cpp.i
 
 src/category.s: src/category.cpp.s
@@ -369,6 +386,7 @@ src/category.s: src/category.cpp.s
 # target to generate assembly for a file
 src/category.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/category_tests.dir/build.make CMakeFiles/category_tests.dir/src/category.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/user_tests.dir/build.make CMakeFiles/user_tests.dir/src/category.cpp.s
 .PHONY : src/category.cpp.s
 
 tests/baseinfo_tests.o: tests/baseinfo_tests.cpp.o

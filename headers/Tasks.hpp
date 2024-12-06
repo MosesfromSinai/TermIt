@@ -18,10 +18,11 @@ class Tasks : public BaseInfo {
     public:
         Tasks(time_t userDueDate, int userPriority, bool userCompleted);
         Tasks();
+        
         string getDueDate() const;
-        void setDueDate(string& dueDateStr);
+        void setDueDate(const string& dueDateStr); 
         int getPriority() const;
-        void setPriority(int& p);
+        void setPriority(int p);                  
         void markAsCompleted();
         void markAsIncomplete();
         bool isCompleted() const;

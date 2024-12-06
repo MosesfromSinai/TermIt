@@ -4,9 +4,9 @@
 #include <sstream>
 
 Tasks::Tasks(time_t dueDate, int priority, bool completed) {
-    dueDate = 0;
-    priority = 0;
-    completed = false;
+    this->dueDate = dueDate;
+    this->priority = priority;
+    this->completed = completed;
 }
 
 Tasks::Tasks() {
@@ -16,30 +16,30 @@ Tasks::Tasks() {
 }
 
 string Tasks::getDueDate() const {
-    char buffer[80]; //stores human-readable version of time_t value
-    struct tm *timeInfo;
-    
-    timeInfo = localtime(&dueDate); //converts time_t to human-readable version
-    
-    strftime(buffer, sizeof(buffer), "%Y-%m-%d", timeInfo); //sets format for due date
-    
-    return string(buffer); //due date from buffer is returned as string
- }
+    char buffer[80]; // Stores human-readable version of time_t value
+    struct tm* timeInfo;
 
-void Tasks::setDueDate(string& dueDateStr) {
-    struct tm timeInfo = {0}; //stores human-readable version of time_t value
-    stringstream ss(dueDateStr); 
-    
-    ss >> get_time(&timeInfo, "%Y-%m-%d"); //parses dueDateStr and fills timeInfo structure
-    
-    dueDate = mktime(&timeInfo); //sets dueDate to time_t value in string form
+    timeInfo = localtime(&dueDate); // Converts time_t to human-readable version
+
+    strftime(buffer, sizeof(buffer), "%Y-%m-%d", timeInfo); // Sets format for due date
+
+    return string(buffer); // Due date from buffer is returned as string
+}
+
+void Tasks::setDueDate(const string& dueDateStr) { // Updated to accept const reference
+    struct tm timeInfo = {0}; // Stores human-readable version of time_t value
+    stringstream ss(dueDateStr);
+
+    ss >> get_time(&timeInfo, "%Y-%m-%d"); // Parses dueDateStr and fills timeInfo structure
+
+    dueDate = mktime(&timeInfo); // Sets dueDate to time_t value in string form
 }
 
 int Tasks::getPriority() const {
     return this->priority;
 }
 
-void Tasks::setPriority(int& p) {
+void Tasks::setPriority(int p) { // Updated to accept by value
     this->priority = p;
 }
 

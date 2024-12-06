@@ -1,6 +1,8 @@
 file(REMOVE_RECURSE
   "CMakeFiles/tasks_tests.dir/src/Tasks.cpp.o"
   "CMakeFiles/tasks_tests.dir/src/Tasks.cpp.o.d"
+  "CMakeFiles/tasks_tests.dir/src/baseinfo.cpp.o"
+  "CMakeFiles/tasks_tests.dir/src/baseinfo.cpp.o.d"
   "CMakeFiles/tasks_tests.dir/tests/tasks_tests.cpp.o"
   "CMakeFiles/tasks_tests.dir/tests/tasks_tests.cpp.o.d"
   "tasks_tests"

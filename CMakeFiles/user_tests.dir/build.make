@@ -97,22 +97,70 @@ CMakeFiles/user_tests.dir/src/User.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/user_tests.dir/src/User.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/src/User.cpp -o CMakeFiles/user_tests.dir/src/User.cpp.s
 
+CMakeFiles/user_tests.dir/src/category.cpp.o: CMakeFiles/user_tests.dir/flags.make
+CMakeFiles/user_tests.dir/src/category.cpp.o: src/category.cpp
+CMakeFiles/user_tests.dir/src/category.cpp.o: CMakeFiles/user_tests.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/user_tests.dir/src/category.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/user_tests.dir/src/category.cpp.o -MF CMakeFiles/user_tests.dir/src/category.cpp.o.d -o CMakeFiles/user_tests.dir/src/category.cpp.o -c /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/src/category.cpp
+
+CMakeFiles/user_tests.dir/src/category.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/user_tests.dir/src/category.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/src/category.cpp > CMakeFiles/user_tests.dir/src/category.cpp.i
+
+CMakeFiles/user_tests.dir/src/category.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/user_tests.dir/src/category.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/src/category.cpp -o CMakeFiles/user_tests.dir/src/category.cpp.s
+
+CMakeFiles/user_tests.dir/src/baseinfo.cpp.o: CMakeFiles/user_tests.dir/flags.make
+CMakeFiles/user_tests.dir/src/baseinfo.cpp.o: src/baseinfo.cpp
+CMakeFiles/user_tests.dir/src/baseinfo.cpp.o: CMakeFiles/user_tests.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/user_tests.dir/src/baseinfo.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/user_tests.dir/src/baseinfo.cpp.o -MF CMakeFiles/user_tests.dir/src/baseinfo.cpp.o.d -o CMakeFiles/user_tests.dir/src/baseinfo.cpp.o -c /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/src/baseinfo.cpp
+
+CMakeFiles/user_tests.dir/src/baseinfo.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/user_tests.dir/src/baseinfo.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/src/baseinfo.cpp > CMakeFiles/user_tests.dir/src/baseinfo.cpp.i
+
+CMakeFiles/user_tests.dir/src/baseinfo.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/user_tests.dir/src/baseinfo.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/src/baseinfo.cpp -o CMakeFiles/user_tests.dir/src/baseinfo.cpp.s
+
+CMakeFiles/user_tests.dir/src/Tasks.cpp.o: CMakeFiles/user_tests.dir/flags.make
+CMakeFiles/user_tests.dir/src/Tasks.cpp.o: src/Tasks.cpp
+CMakeFiles/user_tests.dir/src/Tasks.cpp.o: CMakeFiles/user_tests.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/user_tests.dir/src/Tasks.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/user_tests.dir/src/Tasks.cpp.o -MF CMakeFiles/user_tests.dir/src/Tasks.cpp.o.d -o CMakeFiles/user_tests.dir/src/Tasks.cpp.o -c /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/src/Tasks.cpp
+
+CMakeFiles/user_tests.dir/src/Tasks.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/user_tests.dir/src/Tasks.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/src/Tasks.cpp > CMakeFiles/user_tests.dir/src/Tasks.cpp.i
+
+CMakeFiles/user_tests.dir/src/Tasks.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/user_tests.dir/src/Tasks.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/src/Tasks.cpp -o CMakeFiles/user_tests.dir/src/Tasks.cpp.s
+
 # Object files for target user_tests
 user_tests_OBJECTS = \
 "CMakeFiles/user_tests.dir/tests/user_tests.cpp.o" \
-"CMakeFiles/user_tests.dir/src/User.cpp.o"
+"CMakeFiles/user_tests.dir/src/User.cpp.o" \
+"CMakeFiles/user_tests.dir/src/category.cpp.o" \
+"CMakeFiles/user_tests.dir/src/baseinfo.cpp.o" \
+"CMakeFiles/user_tests.dir/src/Tasks.cpp.o"
 
 # External object files for target user_tests
 user_tests_EXTERNAL_OBJECTS =
 
 user_tests: CMakeFiles/user_tests.dir/tests/user_tests.cpp.o
 user_tests: CMakeFiles/user_tests.dir/src/User.cpp.o
+user_tests: CMakeFiles/user_tests.dir/src/category.cpp.o
+user_tests: CMakeFiles/user_tests.dir/src/baseinfo.cpp.o
+user_tests: CMakeFiles/user_tests.dir/src/Tasks.cpp.o
 user_tests: CMakeFiles/user_tests.dir/build.make
 user_tests: lib/libgtest.a
 user_tests: lib/libgtest_main.a
 user_tests: lib/libgtest.a
 user_tests: CMakeFiles/user_tests.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable user_tests"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX executable user_tests"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/user_tests.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
