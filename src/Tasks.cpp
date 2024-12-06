@@ -10,10 +10,16 @@ Tasks::Tasks(const std::string& name, const std::string& description, time_t due
 Tasks::Tasks() : BaseInfo("", ""), dueDate(0), priority(0), completed(false) {}
 
 std::string Tasks::getDueDate() const {
-    char buffer[80]; 
-    struct tm* timeInfo;
+    if (dueDate == 0) {
+        return "1970-01-01"; 
+    }
 
-    timeInfo = localtime(&dueDate); 
+    char buffer[80]; 
+    struct tm* timeInfo = localtime(&dueDate);
+
+    if (timeInfo == nullptr) { 
+        return "Invalid date";
+    }
 
     strftime(buffer, sizeof(buffer), "%Y-%m-%d", timeInfo); 
 
