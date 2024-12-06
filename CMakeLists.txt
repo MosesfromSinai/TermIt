@@ -3,23 +3,17 @@ cmake_minimum_required(VERSION 3.10)
 add_subdirectory(googletest)
 enable_testing()
 
-set(SRC_FILES
-    src/baseinfo.cpp
-    src/category.cpp
-    src/Tasks.cpp
-    src/User.cpp
-)
-
-# Add test executables
-add_executable(baseinfo_tests tests/baseinfo_tests.cpp)
-add_executable(category_tests tests/category_tests.cpp)
-add_executable(tasks_tests tests/tasks_tests.cpp)
-add_executable(user_tests tests/user_tests.cpp)
-
-# Link tests with GoogleTest
+# Add test executables and link the corresponding source files
+add_executable(baseinfo_tests tests/baseinfo_tests.cpp src/baseinfo.cpp)
 target_link_libraries(baseinfo_tests gtest gtest_main pthread)
+
+add_executable(category_tests tests/category_tests.cpp src/category.cpp)
 target_link_libraries(category_tests gtest gtest_main pthread)
+
+add_executable(tasks_tests tests/tasks_tests.cpp src/Tasks.cpp)
 target_link_libraries(tasks_tests gtest gtest_main pthread)
+
+add_executable(user_tests tests/user_tests.cpp src/User.cpp)
 target_link_libraries(user_tests gtest gtest_main pthread)
 
 # Register tests
