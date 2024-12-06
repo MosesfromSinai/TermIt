@@ -178,9 +178,26 @@ This is a general `Confirmation` screen used to prompt and ask the user if they 
 >  * Each team member should also submit the Individual Contributions Form on Canvas for this final phase. In this form, you need to fill in the names of all team members, the percentage of work contributed by each member for the final phase, and a description of their contributions. Remember that each team member should submit the form individually. -->
  
  ## Screenshots
- > Screenshots of the input/output after running your application
+ ![image](https://github.com/cs100/final-project-aacha013-nwill047-curen08-mavil072/blob/aa065c8fa39fade0b3cad3c94d641b29828c66e1/media/mainscreen.png)
+ ![image](https://github.com/cs100/final-project-aacha013-nwill047-curen08-mavil072/blob/90b98c302b307aa40c6b1247baee7d6b2ca8ddde/media/createtask.png)
+ ![image](https://github.com/cs100/final-project-aacha013-nwill047-curen08-mavil072/blob/90b98c302b307aa40c6b1247baee7d6b2ca8ddde/media/taskselect.png)
  ## Installation/Usage
- > Instructions on installing and running your application
+ The user uses the GUI like any other interface they are familiar with, use the mouse to seelct and interact with the UI as desired. Buttons to perform actions and category tabs to select and browse through the available options.
+ 
+ To install the program:
+ > Clone the main repository
+> 
+ > cd {repository root folder}
+> 
+ > mkdir build
+> 
+ > cd build
+> 
+ > cmake ..
+> 
+ > make
+> 
+ > ./main
  ## Testing
  Our TaskIt project was tested through comprehensive unit testing, with over 5 unit tests developed and executed for each class to validate functionality, edge cases, and expected behaviors. All unit tests passed successfully, demonstrating the correctness of our implementation. Additionally, we utilized Valgrind to detect and resolve memory leaks and errors, ensuring clear memory management and stability in our application.
  
