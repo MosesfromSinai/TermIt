@@ -8,6 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/src/baseinfo.cpp" "CMakeFiles/baseinfo_tests.dir/src/baseinfo.cpp.o" "gcc" "CMakeFiles/baseinfo_tests.dir/src/baseinfo.cpp.o.d"
   "/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/tests/baseinfo_tests.cpp" "CMakeFiles/baseinfo_tests.dir/tests/baseinfo_tests.cpp.o" "gcc" "CMakeFiles/baseinfo_tests.dir/tests/baseinfo_tests.cpp.o.d"
   )
 

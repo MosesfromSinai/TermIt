@@ -1,4 +1,6 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/category_tests.dir/src/category.cpp.o"
+  "CMakeFiles/category_tests.dir/src/category.cpp.o.d"
   "CMakeFiles/category_tests.dir/tests/category_tests.cpp.o"
   "CMakeFiles/category_tests.dir/tests/category_tests.cpp.o.d"
   "category_tests"

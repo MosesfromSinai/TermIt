@@ -8,6 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/src/category.cpp" "CMakeFiles/category_tests.dir/src/category.cpp.o" "gcc" "CMakeFiles/category_tests.dir/src/category.cpp.o.d"
   "/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/tests/category_tests.cpp" "CMakeFiles/category_tests.dir/tests/category_tests.cpp.o" "gcc" "CMakeFiles/category_tests.dir/tests/category_tests.cpp.o.d"
   )
 

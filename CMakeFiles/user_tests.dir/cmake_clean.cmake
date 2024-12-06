@@ -1,4 +1,6 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/user_tests.dir/src/User.cpp.o"
+  "CMakeFiles/user_tests.dir/src/User.cpp.o.d"
   "CMakeFiles/user_tests.dir/tests/user_tests.cpp.o"
   "CMakeFiles/user_tests.dir/tests/user_tests.cpp.o.d"
   "user_tests"

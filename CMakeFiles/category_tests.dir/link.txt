@@ -1,1 +1,1 @@
-/usr/bin/c++ CMakeFiles/category_tests.dir/tests/category_tests.cpp.o -o category_tests  lib/libgtest.a lib/libgtest_main.a -lpthread lib/libgtest.a -lpthread 
+/usr/bin/c++ CMakeFiles/category_tests.dir/tests/category_tests.cpp.o CMakeFiles/category_tests.dir/src/category.cpp.o -o category_tests  lib/libgtest.a lib/libgtest_main.a -lpthread lib/libgtest.a -lpthread 
