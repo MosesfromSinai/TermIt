@@ -1,4 +1,5 @@
-#include "Tasks.hpp"
+#include "../headers/Tasks.hpp"
+#include "../headers/baseinfo.hpp"
 #include <iomanip>
 #include <sstream>
 
@@ -25,7 +26,7 @@ string Tasks::getDueDate() const {
     return string(buffer); //due date from buffer is returned as string
  }
 
-void Tasks::setDueDate(const string& dueDateStr) {
+void Tasks::setDueDate(string& dueDateStr) {
     struct tm timeInfo = {0}; //stores human-readable version of time_t value
     stringstream ss(dueDateStr); 
     
@@ -34,12 +35,12 @@ void Tasks::setDueDate(const string& dueDateStr) {
     dueDate = mktime(&timeInfo); //sets dueDate to time_t value in string form
 }
 
-int getPriority() const {
-    return priority;
+int Tasks::getPriority() const {
+    return this->priority;
 }
 
-void setPriority(int p) {
-    priority = p;
+void Tasks::setPriority(int& p) {
+    this->priority = p;
 }
 
 void Tasks::markAsCompleted() {

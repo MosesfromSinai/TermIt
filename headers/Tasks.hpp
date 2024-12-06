@@ -1,6 +1,7 @@
 #ifndef TASKS_H
 #define TASKS_H
 
+#include "../headers/baseinfo.hpp"
 #include <iostream>
 #include <string>
 #include <chrono>
@@ -18,9 +19,9 @@ class Tasks : public BaseInfo {
         Tasks(time_t userDueDate, int userPriority, bool userCompleted);
         Tasks();
         string getDueDate() const;
-        void setDueDate(string& dueDate);
+        void setDueDate(string& dueDateStr);
         int getPriority() const;
-        void setPriority(int& priority);
+        void setPriority(int& p);
         void markAsCompleted();
         void markAsIncomplete();
         bool isCompleted() const;
