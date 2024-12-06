@@ -10,6 +10,13 @@ set(SRC_FILES
     src/User.cpp
 )
 
+# Add test executable for BaseInfo tests
+add_executable(baseinfo_tests tests/baseinfo_tests.cpp src/baseinfo.cpp)
+
+# Link the test executable with GoogleTest and pthread
+target_link_libraries(baseinfo_tests gtest gtest_main pthread)
+
+
 # Add test executables
 add_executable(baseinfo_tests tests/baseinfo_tests.cpp)
 add_executable(category_tests tests/category_tests.cpp)
