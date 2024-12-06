@@ -182,5 +182,5 @@ This is a general `Confirmation` screen used to prompt and ask the user if they 
  ## Installation/Usage
  > Instructions on installing and running your application
  ## Testing
- Our TaskIt project was tested by using over ___ unit tests per class. Furthermore, we were able to implement the use of Valgrind to ensure there are no ___ and ___. 
+ Our TaskIt project was tested through comprehensive unit testing, with over 5 unit tests developed and executed for each class to validate functionality, edge cases, and expected behaviors. All unit tests passed successfully, demonstrating the correctness of our implementation. Additionally, we utilized Valgrind to detect and resolve memory leaks and errors, ensuring clear memory management and stability in our application.
  
