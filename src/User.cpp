@@ -41,6 +41,6 @@ string User::selectCategory(int index) const { // Select a category by index
         return categories[index];
     } else {
         cout << "Invalid category index." << endl;
-        return " ";
+        return "";
     }
 }
