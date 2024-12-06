@@ -6,11 +6,11 @@
 using namespace std;
 
 int main() {
-    Category workCategory("Work", "Tasks related to work");
+    Category workCategory("CS100", "Final Project Type ish");
 
-    Tasks task1("Task 1", "Finish the report", 0, 1, false);
-    Tasks task2("Task 2", "Prepare slides for presentation", 0, 2, false);
-    Tasks task3("Task 3", "Review team feedback", 0, 3, true);
+    Tasks task1("Task 1", "Finish mewing", 0, 1, false);
+    Tasks task2("Task 2", "Prepare to mog", 0, 2, false);
+    Tasks task3("Task 3", "Review rizz", 0, 3, true);
 
     workCategory.addTask(task1);
     workCategory.addTask(task2);
