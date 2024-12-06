@@ -1,6 +1,6 @@
 #include <iostream>
-#include "headers/category.hpp"
-#include "headers/Tasks.hpp"
+#include "../headers/category.hpp"
+#include "../headers/Tasks.hpp"
 
 int main() {
     Category category("Work", "Tasks related to work");

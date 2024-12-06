@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/main_executable.dir/src/main.cpp.o CMakeFiles/main_executable.dir/src/User.cpp.o CMakeFiles/main_executable.dir/src/category.cpp.o CMakeFiles/main_executable.dir/src/baseinfo.cpp.o CMakeFiles/main_executable.dir/src/Tasks.cpp.o -o main_executable  -lpthread 

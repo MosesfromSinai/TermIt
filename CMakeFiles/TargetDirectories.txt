@@ -2,6 +2,7 @@
 /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles/category_tests.dir
 /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles/tasks_tests.dir
 /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles/user_tests.dir
+/home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles/main_executable.dir
 /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles/test.dir
 /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles/edit_cache.dir
 /home/csmajs/mavil072/final-project-aacha013-nwill047-curen08-mavil072/CMakeFiles/rebuild_cache.dir
