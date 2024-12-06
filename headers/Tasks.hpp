@@ -8,7 +8,7 @@
 
 using namespace std;
 
-class Tasks {
+class Tasks : public BaseInfo {
     protected:
         time_t dueDate;
         int priority;
