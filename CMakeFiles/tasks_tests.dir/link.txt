@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/tasks_tests.dir/tests/tasks_tests.cpp.o CMakeFiles/tasks_tests.dir/src/Tasks.cpp.o CMakeFiles/tasks_tests.dir/src/baseinfo.cpp.o -o tasks_tests  lib/libgtest.a lib/libgtest_main.a -lpthread lib/libgtest.a -lpthread 

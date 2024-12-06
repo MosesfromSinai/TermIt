@@ -4,7 +4,7 @@
 class TasksTest : public ::testing::Test {
 protected:
     Tasks taskDefault;
-    Tasks taskCustom{time(nullptr), 5, true};
+    Tasks taskCustom{"Task Name", "Task Description", time(nullptr), 5, true};
 };
 
 TEST(TasksConstructorTest, DefaultInitializesCorrectly) {
@@ -16,7 +16,7 @@ TEST(TasksConstructorTest, DefaultInitializesCorrectly) {
 
 TEST(TasksConstructorTest, ParameterizedInitializesCorrectly) {
     time_t now = time(nullptr);
-    Tasks task(now, 5, true);
+    Tasks task{"Task Name", "Task Description", now, 5, true};
     EXPECT_EQ(task.getPriority(), 5);
     EXPECT_TRUE(task.isCompleted());
 }

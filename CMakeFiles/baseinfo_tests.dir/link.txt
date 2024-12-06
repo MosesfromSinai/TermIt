@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/baseinfo_tests.dir/tests/baseinfo_tests.cpp.o CMakeFiles/baseinfo_tests.dir/src/baseinfo.cpp.o -o baseinfo_tests  lib/libgtest.a lib/libgtest_main.a -lpthread lib/libgtest.a -lpthread 
