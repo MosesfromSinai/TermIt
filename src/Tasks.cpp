@@ -3,43 +3,37 @@
 #include <iomanip>
 #include <sstream>
 
-Tasks::Tasks(time_t dueDate, int priority, bool completed) {
-    this->dueDate = dueDate;
-    this->priority = priority;
-    this->completed = completed;
-}
+Tasks::Tasks(const std::string& name, const std::string& description, time_t dueDate, int priority, bool completed)
+    : BaseInfo(name, description), dueDate(dueDate), priority(priority), completed(completed) {}
 
-Tasks::Tasks() {
-    dueDate = 0;
-    priority = 0;
-    completed = false;
-}
+// Default constructor
+Tasks::Tasks() : BaseInfo("", ""), dueDate(0), priority(0), completed(false) {}
 
-string Tasks::getDueDate() const {
-    char buffer[80]; // Stores human-readable version of time_t value
+std::string Tasks::getDueDate() const {
+    char buffer[80]; 
     struct tm* timeInfo;
 
-    timeInfo = localtime(&dueDate); // Converts time_t to human-readable version
+    timeInfo = localtime(&dueDate); 
 
-    strftime(buffer, sizeof(buffer), "%Y-%m-%d", timeInfo); // Sets format for due date
+    strftime(buffer, sizeof(buffer), "%Y-%m-%d", timeInfo); 
 
-    return string(buffer); // Due date from buffer is returned as string
+    return std::string(buffer); 
 }
 
-void Tasks::setDueDate(const string& dueDateStr) { // Updated to accept const reference
-    struct tm timeInfo = {0}; // Stores human-readable version of time_t value
-    stringstream ss(dueDateStr);
+void Tasks::setDueDate(const std::string& dueDateStr) { 
+    struct tm timeInfo = {0}; 
+    std::stringstream ss(dueDateStr);
 
-    ss >> get_time(&timeInfo, "%Y-%m-%d"); // Parses dueDateStr and fills timeInfo structure
+    ss >> std::get_time(&timeInfo, "%Y-%m-%d"); 
 
-    dueDate = mktime(&timeInfo); // Sets dueDate to time_t value in string form
+    dueDate = mktime(&timeInfo); 
 }
 
 int Tasks::getPriority() const {
     return this->priority;
 }
 
-void Tasks::setPriority(int p) { // Updated to accept by value
+void Tasks::setPriority(int p) { 
     this->priority = p;
 }
 

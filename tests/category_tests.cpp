@@ -5,16 +5,14 @@
 class CategoryTest : public ::testing::Test {
 protected:
     Category category{"Work", "Tasks related to work"};
-    time_t dueDate = time(nullptr);
-    Tasks task1{dueDate, 1, false}; 
-    Tasks task2{dueDate, 2, true};  
+    Tasks task1{"Task 1", "Description 1", 0, 1, false};
+    Tasks task2{"Task 2", "Description 2", 0, 2, true};
 
     void SetUp() override {
         category.addTask(task1);
         category.addTask(task2);
     }
 };
-
 
 TEST(CategoryConstructorTest, InitializesCorrectly) {
     Category category{"Personal", "Tasks for personal life"};
@@ -23,14 +21,15 @@ TEST(CategoryConstructorTest, InitializesCorrectly) {
 }
 
 TEST_F(CategoryTest, AddTask) {
-    Tasks newTask{time(nullptr), 3, false}; 
+    Tasks newTask{"Task 3", "Description 3", 0, 3, false};
     category.addTask(newTask);
 
     testing::internal::CaptureStdout();
     category.viewTasks();
-    std::string output = testing::internal::GetCapturedStdout();
+    string output = testing::internal::GetCapturedStdout();
 
-    EXPECT_NE(output.find("Task 3"), std::string::npos);
+    EXPECT_NE(output.find("Task 3"), string::npos);
+    EXPECT_NE(output.find("Description 3"), string::npos);
 }
 
 TEST_F(CategoryTest, DeleteExistingTask) {
@@ -38,15 +37,17 @@ TEST_F(CategoryTest, DeleteExistingTask) {
 
     testing::internal::CaptureStdout();
     category.viewTasks();
-    std::string output = testing::internal::GetCapturedStdout();
-    EXPECT_EQ(output.find("Task 1"), std::string::npos); 
+    string output = testing::internal::GetCapturedStdout();
+
+    EXPECT_EQ(output.find("Task 1"), string::npos); // Ensure Task 1 is deleted
+    EXPECT_NE(output.find("Task 2"), string::npos); // Ensure Task 2 still exists
 }
 
 TEST_F(CategoryTest, DeleteNonExistingTask) {
-    Tasks nonExistentTask{dueDate, 5, false};
+    Tasks nonExistentTask{"Nonexistent Task", "Nonexistent Description", 0, 5, false};
     testing::internal::CaptureStderr();
     category.deleteTask(nonExistentTask);
-    std::string errorOutput = testing::internal::GetCapturedStderr();
+    string errorOutput = testing::internal::GetCapturedStderr();
 
     EXPECT_EQ(errorOutput, "Task not found.\n");
 }
@@ -56,17 +57,18 @@ TEST_F(CategoryTest, ClearTasks) {
 
     testing::internal::CaptureStdout();
     category.viewTasks();
-    std::string output = testing::internal::GetCapturedStdout();
+    string output = testing::internal::GetCapturedStdout();
 
     EXPECT_EQ(output, "No tasks in this category.\n");
 }
 
 TEST_F(CategoryTest, ViewTasks) {
-
     testing::internal::CaptureStdout();
     category.viewTasks();
-    std::string output = testing::internal::GetCapturedStdout();
+    string output = testing::internal::GetCapturedStdout();
 
-    EXPECT_NE(output.find("Task 1"), std::string::npos);
-    EXPECT_NE(output.find("Task 2"), std::string::npos);
+    EXPECT_NE(output.find("Task 1"), string::npos);
+    EXPECT_NE(output.find("Description 1"), string::npos);
+    EXPECT_NE(output.find("Task 2"), string::npos);
+    EXPECT_NE(output.find("Description 2"), string::npos);
 }
