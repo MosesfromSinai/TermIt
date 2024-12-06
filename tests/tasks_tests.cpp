@@ -51,8 +51,8 @@ TEST_F(TasksTest, SetAndGetDueDate) {
 }
 
 TEST_F(TasksTest, SetAndGetPriority) {
-    taskDefault.setPriority(3);
-    EXPECT_EQ(taskDefault.getPriority(), 3);
+    taskDefault.setPriority(4);
+    EXPECT_EQ(taskDefault.getPriority(), 4);
 }
 
 TEST_F(TasksTest, MarkAsCompletedAndIncomplete) {
