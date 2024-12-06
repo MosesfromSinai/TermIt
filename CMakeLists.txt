@@ -10,9 +10,6 @@ set(SRC_FILES
     src/User.cpp
 )
 
-# Link any required libraries
-target_link_libraries(main_executable pthread)
-
 # Add test executables
 add_executable(baseinfo_tests tests/baseinfo_tests.cpp)
 add_executable(category_tests tests/category_tests.cpp)
