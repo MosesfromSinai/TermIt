@@ -182,5 +182,5 @@ This is a general `Confirmation` screen used to prompt and ask the user if they 
  ## Installation/Usage
  > Instructions on installing and running your application
  ## Testing
- > How was your project tested/validated? If you used CI, you should have a "build passing" badge in this README.
+ > Our TaskIt project was tested by using over ___ unit tests per class. Furthermore, we were able to implement the use of Valgrind to ensure there are no ___ and ___. 
  
